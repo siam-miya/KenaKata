@@ -2,9 +2,9 @@ import React from 'react'
 
 const Products = () => {
   return (
-  <section className='k'>
+  <section className='bg-blue-400'>
    <div className="container">
-     <div className='grid grid-cols-3 gap-1'>
+     <div className='grid grid-cols-3 gap-4'>
 <div className="card bg-blue-950 w-96 shadow-sm">
   <figure>
     <img
